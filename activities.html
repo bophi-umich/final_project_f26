@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<!-- my physical activities | bo phi's fitness + diet log. Sample content is marked "sample"; edit anything between the tags. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>my physical activities | bo phi's fitness + diet log</title>
+  <meta name="description" content="A day-by-day log of workouts for one week.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">skip to main content</a>
+
+  <header class="site-header">
+    <p class="hl-name"><strong>bo phi's fitness + diet log</strong></p>
+    <nav class="site-nav" aria-label="main">
+      <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="eats.html">my eats</a></li>
+        <li><a href="activities.html" aria-current="page">my physical activities</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1>my physical activities</h1>
+    <div class="grid">
+      <section class="box box--cream span-all" aria-labelledby="intro-h">
+        <h2 id="intro-h">how i moved this week</h2>
+        <p>a day-by-day log of workouts with notes and photos. everything below is sample content, so swap in your real week.</p>
+      </section>
+
+      <section class="box box--green span-all" aria-labelledby="summary-h">
+        <h2 id="summary-h">weekly summary</h2>
+        <!-- Update these numbers by hand for now. A later script could add them up from the cards. -->
+        <ul class="stat-list">
+          <li><strong>total active minutes:</strong> 280 (sample)</li>
+          <li><strong>active days:</strong> 6 of 7 (sample)</li>
+          <li><strong>favorite workout:</strong> [PLACEHOLDER]</li>
+        </ul>
+      </section>
+
+      <form id="filter-form" class="box box--cream span-all" aria-labelledby="filter-h">
+        <h2 id="filter-h">filter + sort</h2>
+        <!-- TODO (script.js): these controls are labelled and ready; wiring them up comes later. -->
+        <div class="controls">
+          <div class="field">
+            <label for="filter-day">day</label>
+            <select id="filter-day" name="day">
+            <option value="all">all days</option>
+            <option value="mon">monday</option>
+            <option value="tue">tuesday</option>
+            <option value="wed">wednesday</option>
+            <option value="thu">thursday</option>
+            <option value="fri">friday</option>
+            <option value="sat">saturday</option>
+            <option value="sun">sunday</option>
+          </select>
+          </div>
+          <div class="field">
+            <label for="filter-type">activity type</label>
+            <select id="filter-type" name="type">
+            <option value="all">all types</option>
+            <option value="running">running</option>
+            <option value="climbing">climbing</option>
+            <option value="yoga">yoga</option>
+            <option value="walking">walking</option>
+            <option value="strength">strength</option>
+            <option value="rest">rest</option>
+          </select>
+          </div>
+          <div class="field">
+            <label for="filter-effort">effort level</label>
+            <select id="filter-effort" name="effort">
+            <option value="all">all levels</option>
+            <option value="1">1 - easy</option>
+            <option value="2">2 - light</option>
+            <option value="3">3 - moderate</option>
+            <option value="4">4 - hard</option>
+            <option value="5">5 - max</option>
+          </select>
+          </div>
+          <div class="field">
+            <label for="sort-by">sort by</label>
+            <select id="sort-by" name="sort">
+            <option value="day">day of the week</option>
+            <option value="minutes-desc">minutes, longest first</option>
+            <option value="effort-desc">effort, hardest first</option>
+          </select>
+          </div>
+          <div class="field">
+            <label for="search-notes">search my notes</label>
+            <input type="search" id="search-notes" name="q">
+          </div>
+          <div class="button-row">
+            <button type="submit">apply</button>
+            <button type="reset">reset</button>
+          </div>
+        </div>
+        <p id="results-status" class="status" role="status" aria-live="polite">showing all 7 entries (script not wired up yet).</p>
+      </form>
+
+      <section class="span-all" aria-labelledby="log-h">
+        <h2 id="log-h">the log, monday to sunday</h2>
+        <div class="grid" id="card-grid">
+          <article class="card" data-day="mon" data-type="running" data-minutes="30" data-effort="3">
+            <p class="day-label"><span>monday</span>, <time datetime="2026-11-23">Nov 23</time></p>
+            <!-- Replace the placeholder div with a real photo when ready:
+                 <img src="images/activities-mon.jpg" alt="describe what is in the photo"> -->
+            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: easy 5k"><span>photo goes here</span></div>
+            <h3>sample: easy 5k</h3>
+            <ul class="meta">
+              <li><span class="tag">running</span></li>
+              <li>30 minutes</li>
+              <li class="rating">effort: 3 out of 5</li>
+            </ul>
+            <p>felt good, cold morning. add pace + route notes.</p>
+            <p class="sample-note">sample entry, replace with your real log.</p>
+          </article>
+          <article class="card" data-day="tue" data-type="strength" data-minutes="45" data-effort="4">
+            <p class="day-label"><span>tuesday</span>, <time datetime="2026-11-24">Nov 24</time></p>
+            <!-- Replace the placeholder div with a real photo when ready:
+                 <img src="images/activities-tue.jpg" alt="describe what is in the photo"> -->
+            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: gym upper body"><span>photo goes here</span></div>
+            <h3>sample: gym upper body</h3>
+            <ul class="meta">
+              <li><span class="tag">strength</span></li>
+              <li>45 minutes</li>
+              <li class="rating">effort: 4 out of 5</li>
+            </ul>
+            <p>[PLACEHOLDER: lifts you did].</p>
+            <p class="sample-note">sample entry, replace with your real log.</p>
+          </article>
+          <article class="card" data-day="wed" data-type="rest" data-minutes="0" data-effort="1">
+            <p class="day-label"><span>wednesday</span>, <time datetime="2026-11-25">Nov 25</time></p>
+            <!-- Replace the placeholder div with a real photo when ready:
+                 <img src="images/activities-wed.jpg" alt="describe what is in the photo"> -->
+            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: rest day"><span>photo goes here</span></div>
+            <h3>sample: rest day</h3>
+            <ul class="meta">
+              <li><span class="tag">rest</span></li>
+              <li>0 minutes</li>
+              <li class="rating">effort: 1 out of 5</li>
+            </ul>
+            <p>stretched a little. rest days count!</p>
+            <p class="sample-note">sample entry, replace with your real log.</p>
+          </article>
+          <article class="card" data-day="thu" data-type="climbing" data-minutes="75" data-effort="4">
+            <p class="day-label"><span>thursday</span>, <time datetime="2026-11-26">Nov 26</time></p>
+            <!-- Replace the placeholder div with a real photo when ready:
+                 <img src="images/activities-thu.jpg" alt="describe what is in the photo"> -->
+            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: bouldering"><span>photo goes here</span></div>
+            <h3>sample: bouldering</h3>
+            <ul class="meta">
+              <li><span class="tag">climbing</span></li>
+              <li>75 minutes</li>
+              <li class="rating">effort: 4 out of 5</li>
+            </ul>
+            <p>worked on a new route. sore forearms.</p>
+            <p class="sample-note">sample entry, replace with your real log.</p>
+          </article>
+          <article class="card" data-day="fri" data-type="yoga" data-minutes="30" data-effort="2">
+            <p class="day-label"><span>friday</span>, <time datetime="2026-11-27">Nov 27</time></p>
+            <!-- Replace the placeholder div with a real photo when ready:
+                 <img src="images/activities-fri.jpg" alt="describe what is in the photo"> -->
+            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: evening flow"><span>photo goes here</span></div>
+            <h3>sample: evening flow</h3>
+            <ul class="meta">
+              <li><span class="tag">yoga</span></li>
+              <li>30 minutes</li>
+              <li class="rating">effort: 2 out of 5</li>
+            </ul>
+            <p>20-minute video plus a stretch.</p>
+            <p class="sample-note">sample entry, replace with your real log.</p>
+          </article>
+          <article class="card" data-day="sat" data-type="running" data-minutes="60" data-effort="4">
+            <p class="day-label"><span>saturday</span>, <time datetime="2026-11-28">Nov 28</time></p>
+            <!-- Replace the placeholder div with a real photo when ready:
+                 <img src="images/activities-sat.jpg" alt="describe what is in the photo"> -->
+            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: long run"><span>photo goes here</span></div>
+            <h3>sample: long run</h3>
+            <ul class="meta">
+              <li><span class="tag">running</span></li>
+              <li>60 minutes</li>
+              <li class="rating">effort: 4 out of 5</li>
+            </ul>
+            <p>longest run of the week. add the strava link.</p>
+            <p class="sample-note">sample entry, replace with your real log.</p>
+          </article>
+          <article class="card" data-day="sun" data-type="walking" data-minutes="40" data-effort="1">
+            <p class="day-label"><span>sunday</span>, <time datetime="2026-11-29">Nov 29</time></p>
+            <!-- Replace the placeholder div with a real photo when ready:
+                 <img src="images/activities-sun.jpg" alt="describe what is in the photo"> -->
+            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: walk around campus"><span>photo goes here</span></div>
+            <h3>sample: walk around campus</h3>
+            <ul class="meta">
+              <li><span class="tag">walking</span></li>
+              <li>40 minutes</li>
+              <li class="rating">effort: 1 out of 5</li>
+            </ul>
+            <p>easy recovery walk with a friend.</p>
+            <p class="sample-note">sample entry, replace with your real log.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>made by bo phi, u-m school of information (si 539 final project, fall 2026). <a href="#main">back to top</a></p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

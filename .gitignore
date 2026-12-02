@@ -1,0 +1,8 @@
+# OS + editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+# local notes you don't want published
+notes-private/
