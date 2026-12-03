@@ -13,7 +13,6 @@
    3. TABLET  — @media screen and (min-width: 600px)
    4. DESKTOP — @media screen and (min-width: 900px)
    5. prefers-reduced-motion
-   6. prefers-color-scheme (dark)
    ========================================================================== */
 
 /* 1. PALETTE + SIZING ------------------------------------------------------ */
@@ -442,40 +441,5 @@ button:hover { background: var(--orange); color: #000000; }
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
-  }
-}
-
-/* ==========================================================================
-   6. PREFERS-COLOR-SCHEME: dark
-   Darkens the page and boxes while keeping text contrast high (WCAG AA).
-   Star fill stays yellow (#f5b301). Hover highlights stay yellow with black
-   text so the yellow is never the only cue and contrast stays high.
-   ========================================================================== */
-@media screen and (prefers-color-scheme: dark) {
-  :root {
-    --page-bg: #2a1c0a;
-    --box-white: #1e1a14;
-    --box-cream: #2a2418;
-    --ink: #f3efe6;
-    --link: #b8c8ff;              /* light navy on dark boxes, AA on #1e1a14 */
-    --highlight: rgba(255, 208, 0, 0.85);
-    --highlight-strong: rgba(255, 208, 0, 1);
-
-    /* Darkened pastels, chosen so #f3efe6 text meets 4.5:1 contrast. */
-    --tan: #3d301e;
-    --green: #24361f;
-    --blue: #1e2a46;
-    --orange: #4a3208;
-    --purple: #2e2238;
-    --red: #4a1e1a;
-    --mint: #1e2e2a;
-
-    --star-fill: #f5b301;
-    --star-edge: #000000;         /* dark edge keeps yellow stars readable */
-  }
-
-  html,
-  body {
-    background-color: var(--page-bg);
   }
 }
