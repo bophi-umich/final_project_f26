@@ -17,6 +17,7 @@
 
 /* 1. PALETTE + SIZING ------------------------------------------------------ */
 :root {
+  color-scheme: only light;    /* keep the original colors even if the device/browser is in dark mode */
   --page-bg: #a87932;          /* olive-gold full-page background */
   --box-white: #ffffff;
   --box-cream: #f9f5e2;
