@@ -1,11 +1,16 @@
 <!DOCTYPE html>
-<!-- my eats | bo phi's fitness + diet log. Sample content is marked "sample"; edit anything between the tags. -->
+<!-- my eats | bo phi's fitness + diet log.
+     Entries are in chronological order by photo capture date.
+     To set a star rating on a card, change the article's .star-rating
+     data-rating attribute to 1, 2, 3, 4, or 5 (leave 0 until you rate it).
+     The yellow filled stars update from that one attribute. Also update
+     the aria-label so it matches, e.g. "Rating: 4 out of 5 stars". -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>my eats | bo phi's fitness + diet log</title>
-  <meta name="description" content="A day-by-day log of meals for one week.">
+  <meta name="description" content="A log of meals with photos, ratings, and notes.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,8 +31,8 @@
     <h1>my eats</h1>
     <div class="grid">
       <section class="box box--cream span-all" aria-labelledby="intro-h">
-        <h2 id="intro-h">what i ate this week</h2>
-        <p>one meal (or more!) from each day, with a photo, a rating, and a note. everything below is sample content, so swap in your real week.</p>
+        <h2 id="intro-h">what i ate</h2>
+        <p>meals from my log, oldest first, each with a photo, a star rating, a name, and a short description. anything marked [PLACEHOLDER] is waiting for me to fill in.</p>
       </section>
 
       <form id="filter-form" class="box box--cream span-all" aria-labelledby="filter-h">
@@ -85,111 +90,115 @@
             <button type="reset">reset</button>
           </div>
         </div>
-        <p id="results-status" class="status" role="status" aria-live="polite">showing all 7 entries (script not wired up yet).</p>
+        <p id="results-status" class="status" role="status" aria-live="polite">showing all 6 entries (script not wired up yet).</p>
       </form>
 
-      <!-- Weekly log: one <article> per entry. Copy one block to add an entry. -->
       <section class="span-all" aria-labelledby="log-h">
-        <h2 id="log-h">the log, monday to sunday</h2>
+        <h2 id="log-h">the log</h2>
         <div class="grid" id="card-grid">
-          <article class="card" data-day="mon" data-meal="breakfast" data-cuisine="homemade" data-rating="4">
-            <p class="day-label"><span>monday</span>, <time datetime="2026-11-23">Nov 23</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/eats-mon.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: oatmeal + berries"><span>photo goes here</span></div>
-            <h3>sample: oatmeal + berries</h3>
-            <ul class="meta">
-              <li><span class="tag">breakfast</span></li>
-              <li><span class="tag">homemade</span></li>
-              <li class="rating">rating: 4 out of 5</li>
-            </ul>
-            <p>quick before class. add a note about how you felt after eating.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="tue" data-rating="0">
+            <p class="day-label"><span>tuesday</span>, <time datetime="2026-11-10">Nov 10, 2026</time></p>
+            <div class="card-media">
+              <img src="images/eats/eats-01-2026-11-10.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <!-- Edit data-rating (0–5) and the matching aria-label when you rate this meal. -->
+            <div class="star-rating" data-rating="0" role="img" aria-label="Rating: [PLACEHOLDER] out of 5 stars">
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+            </div>
+            <h3>[PLACEHOLDER: dish or meal name]</h3>
+            <p>[PLACEHOLDER: short description]</p>
           </article>
-          <article class="card" data-day="tue" data-meal="lunch" data-cuisine="japanese" data-rating="5">
-            <p class="day-label"><span>tuesday</span>, <time datetime="2026-11-24">Nov 24</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/eats-tue.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: chicken katsu bowl"><span>photo goes here</span></div>
-            <h3>sample: chicken katsu bowl</h3>
-            <ul class="meta">
-              <li><span class="tag">lunch</span></li>
-              <li><span class="tag">japanese</span></li>
-              <li class="rating">rating: 5 out of 5</li>
-            </ul>
-            <p>[PLACEHOLDER: where you got it]. crispy and filling.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="tue" data-rating="0">
+            <p class="day-label"><span>tuesday</span>, <time datetime="2026-11-17">Nov 17, 2026</time></p>
+            <div class="card-media">
+              <img src="images/eats/eats-02-2026-11-17.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <!-- Edit data-rating (0–5) and the matching aria-label when you rate this meal. -->
+            <div class="star-rating" data-rating="0" role="img" aria-label="Rating: [PLACEHOLDER] out of 5 stars">
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+            </div>
+            <h3>[PLACEHOLDER: dish or meal name]</h3>
+            <p>[PLACEHOLDER: short description]</p>
           </article>
-          <article class="card" data-day="wed" data-meal="dinner" data-cuisine="italian" data-rating="3">
-            <p class="day-label"><span>wednesday</span>, <time datetime="2026-11-25">Nov 25</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/eats-wed.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: pasta night"><span>photo goes here</span></div>
-            <h3>sample: pasta night</h3>
-            <ul class="meta">
-              <li><span class="tag">dinner</span></li>
-              <li><span class="tag">italian</span></li>
-              <li class="rating">rating: 3 out of 5</li>
-            </ul>
-            <p>cooked with roommates. next time: more veggies.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="sun" data-rating="0">
+            <p class="day-label"><span>sunday</span>, <time datetime="2026-11-22">Nov 22, 2026</time></p>
+            <div class="card-media">
+              <img src="images/eats/eats-03-2026-11-22.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <!-- Edit data-rating (0–5) and the matching aria-label when you rate this meal. -->
+            <div class="star-rating" data-rating="0" role="img" aria-label="Rating: [PLACEHOLDER] out of 5 stars">
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+            </div>
+            <h3>[PLACEHOLDER: dish or meal name]</h3>
+            <p>[PLACEHOLDER: short description]</p>
           </article>
-          <article class="card" data-day="thu" data-meal="snack" data-cuisine="american" data-rating="4">
-            <p class="day-label"><span>thursday</span>, <time datetime="2026-11-26">Nov 26</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/eats-thu.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: yogurt + granola"><span>photo goes here</span></div>
-            <h3>sample: yogurt + granola</h3>
-            <ul class="meta">
-              <li><span class="tag">snack</span></li>
-              <li><span class="tag">american</span></li>
-              <li class="rating">rating: 4 out of 5</li>
-            </ul>
-            <p>post-workout snack.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="sun" data-rating="0">
+            <p class="day-label"><span>sunday</span>, <time datetime="2026-11-22">Nov 22, 2026</time></p>
+            <div class="card-media">
+              <img src="images/eats/eats-04-2026-11-22.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <!-- Edit data-rating (0–5) and the matching aria-label when you rate this meal. -->
+            <div class="star-rating" data-rating="0" role="img" aria-label="Rating: [PLACEHOLDER] out of 5 stars">
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+            </div>
+            <h3>[PLACEHOLDER: dish or meal name]</h3>
+            <p>[PLACEHOLDER: short description]</p>
           </article>
-          <article class="card" data-day="fri" data-meal="dinner" data-cuisine="mexican" data-rating="4">
-            <p class="day-label"><span>friday</span>, <time datetime="2026-11-27">Nov 27</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/eats-fri.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: burrito bowl"><span>photo goes here</span></div>
-            <h3>sample: burrito bowl</h3>
-            <ul class="meta">
-              <li><span class="tag">dinner</span></li>
-              <li><span class="tag">mexican</span></li>
-              <li class="rating">rating: 4 out of 5</li>
-            </ul>
-            <p>big portion. saved half for tomorrow.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="thu" data-rating="0">
+            <p class="day-label"><span>thursday</span>, <time datetime="2026-11-26">Nov 26, 2026</time></p>
+            <div class="card-media">
+              <img src="images/eats/eats-05-2026-11-26.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <!-- Edit data-rating (0–5) and the matching aria-label when you rate this meal. -->
+            <div class="star-rating" data-rating="0" role="img" aria-label="Rating: [PLACEHOLDER] out of 5 stars">
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+            </div>
+            <h3>[PLACEHOLDER: dish or meal name]</h3>
+            <p>[PLACEHOLDER: short description]</p>
           </article>
-          <article class="card" data-day="sat" data-meal="breakfast" data-cuisine="american" data-rating="5">
-            <p class="day-label"><span>saturday</span>, <time datetime="2026-11-28">Nov 28</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/eats-sat.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: weekend pancakes"><span>photo goes here</span></div>
-            <h3>sample: weekend pancakes</h3>
-            <ul class="meta">
-              <li><span class="tag">breakfast</span></li>
-              <li><span class="tag">american</span></li>
-              <li class="rating">rating: 5 out of 5</li>
-            </ul>
-            <p>slow saturday morning treat.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="thu" data-rating="0">
+            <p class="day-label"><span>thursday</span>, <time datetime="2026-11-26">Nov 26, 2026</time></p>
+            <div class="card-media">
+              <img src="images/eats/eats-06-2026-11-26.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <!-- Edit data-rating (0–5) and the matching aria-label when you rate this meal. -->
+            <div class="star-rating" data-rating="0" role="img" aria-label="Rating: [PLACEHOLDER] out of 5 stars">
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+              <span class="star" aria-hidden="true"></span>
+            </div>
+            <h3>[PLACEHOLDER: dish or meal name]</h3>
+            <p>[PLACEHOLDER: short description]</p>
           </article>
-          <article class="card" data-day="sun" data-meal="dinner" data-cuisine="homemade" data-rating="4">
-            <p class="day-label"><span>sunday</span>, <time datetime="2026-11-29">Nov 29</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/eats-sun.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: stir-fry"><span>photo goes here</span></div>
-            <h3>sample: stir-fry</h3>
-            <ul class="meta">
-              <li><span class="tag">dinner</span></li>
-              <li><span class="tag">homemade</span></li>
-              <li class="rating">rating: 4 out of 5</li>
-            </ul>
-            <p>meal prep for the week ahead.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
-          </article>
+
         </div>
       </section>
     </div>

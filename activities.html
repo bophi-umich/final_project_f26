@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<!-- my physical activities | bo phi's fitness + diet log. Sample content is marked "sample"; edit anything between the tags. -->
+<!-- my physical activities | bo phi's fitness + diet log.
+     Entries are in chronological order by capture / creation date,
+     with photos and videos interleaved. -->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>my physical activities | bo phi's fitness + diet log</title>
-  <meta name="description" content="A day-by-day log of workouts for one week.">
+  <meta name="description" content="A log of workouts with photos, videos, and notes.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,16 +28,16 @@
     <h1>my physical activities</h1>
     <div class="grid">
       <section class="box box--cream span-all" aria-labelledby="intro-h">
-        <h2 id="intro-h">how i moved this week</h2>
-        <p>a day-by-day log of workouts with notes and photos. everything below is sample content, so swap in your real week.</p>
+        <h2 id="intro-h">how i moved</h2>
+        <p>workouts from my log, oldest first, each with a photo or video and space for distance, weather, how i felt, and a short description. anything marked [PLACEHOLDER] is waiting for me to fill in.</p>
       </section>
 
       <section class="box box--green span-all" aria-labelledby="summary-h">
         <h2 id="summary-h">weekly summary</h2>
         <!-- Update these numbers by hand for now. A later script could add them up from the cards. -->
         <ul class="stat-list">
-          <li><strong>total active minutes:</strong> 280 (sample)</li>
-          <li><strong>active days:</strong> 6 of 7 (sample)</li>
+          <li><strong>total active minutes:</strong> [PLACEHOLDER]</li>
+          <li><strong>active days:</strong> [PLACEHOLDER]</li>
           <li><strong>favorite workout:</strong> [PLACEHOLDER]</li>
         </ul>
       </section>
@@ -101,106 +103,140 @@
       </form>
 
       <section class="span-all" aria-labelledby="log-h">
-        <h2 id="log-h">the log, monday to sunday</h2>
+        <h2 id="log-h">the log</h2>
         <div class="grid" id="card-grid">
-          <article class="card" data-day="mon" data-type="running" data-minutes="30" data-effort="3">
-            <p class="day-label"><span>monday</span>, <time datetime="2026-11-23">Nov 23</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/activities-mon.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: easy 5k"><span>photo goes here</span></div>
-            <h3>sample: easy 5k</h3>
-            <ul class="meta">
-              <li><span class="tag">running</span></li>
-              <li>30 minutes</li>
-              <li class="rating">effort: 3 out of 5</li>
-            </ul>
-            <p>felt good, cold morning. add pace + route notes.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="tue">
+            <p class="day-label"><span>tuesday</span>, <time datetime="2026-10-27">Oct 27, 2026</time></p>
+            <div class="card-media">
+              <video controls preload="metadata" width="1080" height="1920" poster="images/activities/activity-01-2026-10-27.jpg">
+                <source src="images/activities/activity-01-2026-10-27.mp4" type="video/mp4">
+                [PLACEHOLDER: text alternative for this video]
+              </video>
+            </div>
+            <p class="media-alt">[PLACEHOLDER: text alternative for this video]</p>
+            <dl class="activity-details">
+              <dt>Distance ran</dt>
+              <dd>[PLACEHOLDER: distance]</dd>
+              <dt>Weather</dt>
+              <dd>[PLACEHOLDER: weather that day]</dd>
+              <dt>How I felt</dt>
+              <dd>[PLACEHOLDER: how I felt]</dd>
+              <dt>Description</dt>
+              <dd>[PLACEHOLDER: short description]</dd>
+            </dl>
           </article>
-          <article class="card" data-day="tue" data-type="strength" data-minutes="45" data-effort="4">
-            <p class="day-label"><span>tuesday</span>, <time datetime="2026-11-24">Nov 24</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/activities-tue.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: gym upper body"><span>photo goes here</span></div>
-            <h3>sample: gym upper body</h3>
-            <ul class="meta">
-              <li><span class="tag">strength</span></li>
-              <li>45 minutes</li>
-              <li class="rating">effort: 4 out of 5</li>
-            </ul>
-            <p>[PLACEHOLDER: lifts you did].</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="tue">
+            <p class="day-label"><span>tuesday</span>, <time datetime="2026-11-03">Nov 3, 2026</time></p>
+            <div class="card-media">
+              <video controls preload="metadata" width="1080" height="1920" poster="images/activities/activity-02-2026-11-03.jpg">
+                <source src="images/activities/activity-02-2026-11-03.mp4" type="video/mp4">
+                [PLACEHOLDER: text alternative for this video]
+              </video>
+            </div>
+            <p class="media-alt">[PLACEHOLDER: text alternative for this video]</p>
+            <dl class="activity-details">
+              <dt>Distance ran</dt>
+              <dd>[PLACEHOLDER: distance]</dd>
+              <dt>Weather</dt>
+              <dd>[PLACEHOLDER: weather that day]</dd>
+              <dt>How I felt</dt>
+              <dd>[PLACEHOLDER: how I felt]</dd>
+              <dt>Description</dt>
+              <dd>[PLACEHOLDER: short description]</dd>
+            </dl>
           </article>
-          <article class="card" data-day="wed" data-type="rest" data-minutes="0" data-effort="1">
-            <p class="day-label"><span>wednesday</span>, <time datetime="2026-11-25">Nov 25</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/activities-wed.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: rest day"><span>photo goes here</span></div>
-            <h3>sample: rest day</h3>
-            <ul class="meta">
-              <li><span class="tag">rest</span></li>
-              <li>0 minutes</li>
-              <li class="rating">effort: 1 out of 5</li>
-            </ul>
-            <p>stretched a little. rest days count!</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="wed">
+            <p class="day-label"><span>wednesday</span>, <time datetime="2026-11-04">Nov 4, 2026</time></p>
+            <div class="card-media">
+              <img src="images/activities/activity-03-2026-11-04.jpg" width="1600" height="2134" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <dl class="activity-details">
+              <dt>Distance ran</dt>
+              <dd>[PLACEHOLDER: distance]</dd>
+              <dt>Weather</dt>
+              <dd>[PLACEHOLDER: weather that day]</dd>
+              <dt>How I felt</dt>
+              <dd>[PLACEHOLDER: how I felt]</dd>
+              <dt>Description</dt>
+              <dd>[PLACEHOLDER: short description]</dd>
+            </dl>
           </article>
-          <article class="card" data-day="thu" data-type="climbing" data-minutes="75" data-effort="4">
-            <p class="day-label"><span>thursday</span>, <time datetime="2026-11-26">Nov 26</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/activities-thu.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: bouldering"><span>photo goes here</span></div>
-            <h3>sample: bouldering</h3>
-            <ul class="meta">
-              <li><span class="tag">climbing</span></li>
-              <li>75 minutes</li>
-              <li class="rating">effort: 4 out of 5</li>
-            </ul>
-            <p>worked on a new route. sore forearms.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="sun">
+            <p class="day-label"><span>sunday</span>, <time datetime="2026-11-08">Nov 8, 2026</time></p>
+            <div class="card-media">
+              <img src="images/activities/activity-04-2026-11-08.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <dl class="activity-details">
+              <dt>Distance ran</dt>
+              <dd>[PLACEHOLDER: distance]</dd>
+              <dt>Weather</dt>
+              <dd>[PLACEHOLDER: weather that day]</dd>
+              <dt>How I felt</dt>
+              <dd>[PLACEHOLDER: how I felt]</dd>
+              <dt>Description</dt>
+              <dd>[PLACEHOLDER: short description]</dd>
+            </dl>
           </article>
-          <article class="card" data-day="fri" data-type="yoga" data-minutes="30" data-effort="2">
-            <p class="day-label"><span>friday</span>, <time datetime="2026-11-27">Nov 27</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/activities-fri.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: evening flow"><span>photo goes here</span></div>
-            <h3>sample: evening flow</h3>
-            <ul class="meta">
-              <li><span class="tag">yoga</span></li>
-              <li>30 minutes</li>
-              <li class="rating">effort: 2 out of 5</li>
-            </ul>
-            <p>20-minute video plus a stretch.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="wed">
+            <p class="day-label"><span>wednesday</span>, <time datetime="2026-11-11">Nov 11, 2026</time></p>
+            <div class="card-media">
+              <video controls preload="metadata" width="1080" height="1920" poster="images/activities/activity-05-2026-11-11.jpg">
+                <source src="images/activities/activity-05-2026-11-11.mp4" type="video/mp4">
+                [PLACEHOLDER: text alternative for this video]
+              </video>
+            </div>
+            <p class="media-alt">[PLACEHOLDER: text alternative for this video]</p>
+            <dl class="activity-details">
+              <dt>Distance ran</dt>
+              <dd>[PLACEHOLDER: distance]</dd>
+              <dt>Weather</dt>
+              <dd>[PLACEHOLDER: weather that day]</dd>
+              <dt>How I felt</dt>
+              <dd>[PLACEHOLDER: how I felt]</dd>
+              <dt>Description</dt>
+              <dd>[PLACEHOLDER: short description]</dd>
+            </dl>
           </article>
-          <article class="card" data-day="sat" data-type="running" data-minutes="60" data-effort="4">
-            <p class="day-label"><span>saturday</span>, <time datetime="2026-11-28">Nov 28</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/activities-sat.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: long run"><span>photo goes here</span></div>
-            <h3>sample: long run</h3>
-            <ul class="meta">
-              <li><span class="tag">running</span></li>
-              <li>60 minutes</li>
-              <li class="rating">effort: 4 out of 5</li>
-            </ul>
-            <p>longest run of the week. add the strava link.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="wed">
+            <p class="day-label"><span>wednesday</span>, <time datetime="2026-11-18">Nov 18, 2026</time></p>
+            <div class="card-media">
+              <img src="images/activities/activity-06-2026-11-18.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <dl class="activity-details">
+              <dt>Distance ran</dt>
+              <dd>[PLACEHOLDER: distance]</dd>
+              <dt>Weather</dt>
+              <dd>[PLACEHOLDER: weather that day]</dd>
+              <dt>How I felt</dt>
+              <dd>[PLACEHOLDER: how I felt]</dd>
+              <dt>Description</dt>
+              <dd>[PLACEHOLDER: short description]</dd>
+            </dl>
           </article>
-          <article class="card" data-day="sun" data-type="walking" data-minutes="40" data-effort="1">
-            <p class="day-label"><span>sunday</span>, <time datetime="2026-11-29">Nov 29</time></p>
-            <!-- Replace the placeholder div with a real photo when ready:
-                 <img src="images/activities-sun.jpg" alt="describe what is in the photo"> -->
-            <div class="card-image" role="img" aria-label="sample photo placeholder: sample: walk around campus"><span>photo goes here</span></div>
-            <h3>sample: walk around campus</h3>
-            <ul class="meta">
-              <li><span class="tag">walking</span></li>
-              <li>40 minutes</li>
-              <li class="rating">effort: 1 out of 5</li>
-            </ul>
-            <p>easy recovery walk with a friend.</p>
-            <p class="sample-note">sample entry, replace with your real log.</p>
+
+          <article class="card" data-day="thu">
+            <p class="day-label"><span>thursday</span>, <time datetime="2026-11-19">Nov 19, 2026</time></p>
+            <div class="card-media">
+              <img src="images/activities/activity-07-2026-11-19.jpg" width="1600" height="2133" alt="[PLACEHOLDER: describe this photo]" loading="lazy">
+            </div>
+            <dl class="activity-details">
+              <dt>Distance ran</dt>
+              <dd>[PLACEHOLDER: distance]</dd>
+              <dt>Weather</dt>
+              <dd>[PLACEHOLDER: weather that day]</dd>
+              <dt>How I felt</dt>
+              <dd>[PLACEHOLDER: how I felt]</dd>
+              <dt>Description</dt>
+              <dd>[PLACEHOLDER: short description]</dd>
+            </dl>
           </article>
+
         </div>
       </section>
     </div>
