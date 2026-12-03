@@ -42,67 +42,6 @@
         </ul>
       </section>
 
-      <form id="filter-form" class="box box--cream span-all" aria-labelledby="filter-h">
-        <fieldset>
-          <legend id="filter-h">filter + sort</legend>
-        <!-- TODO (script.js): these controls are labelled and ready; wiring them up comes later. -->
-        <div class="controls">
-          <div class="field">
-            <label for="filter-day">day</label>
-            <select id="filter-day" name="day">
-            <option value="all">all days</option>
-            <option value="mon">monday</option>
-            <option value="tue">tuesday</option>
-            <option value="wed">wednesday</option>
-            <option value="thu">thursday</option>
-            <option value="fri">friday</option>
-            <option value="sat">saturday</option>
-            <option value="sun">sunday</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="filter-type">activity type</label>
-            <select id="filter-type" name="type">
-            <option value="all">all types</option>
-            <option value="running">running</option>
-            <option value="climbing">climbing</option>
-            <option value="yoga">yoga</option>
-            <option value="walking">walking</option>
-            <option value="strength">strength</option>
-            <option value="rest">rest</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="filter-effort">effort level</label>
-            <select id="filter-effort" name="effort">
-            <option value="all">all levels</option>
-            <option value="1">1 - easy</option>
-            <option value="2">2 - light</option>
-            <option value="3">3 - moderate</option>
-            <option value="4">4 - hard</option>
-            <option value="5">5 - max</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="sort-by">sort by</label>
-            <select id="sort-by" name="sort">
-            <option value="day">day of the week</option>
-            <option value="minutes-desc">minutes, longest first</option>
-            <option value="effort-desc">effort, hardest first</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="search-notes">search my notes</label>
-            <input type="search" id="search-notes" name="q">
-          </div>
-          <div class="button-row">
-            <button type="submit">apply</button>
-            <button type="reset">reset</button>
-          </div>
-        </div>
-        <p id="results-status" class="status" role="status" aria-live="polite">showing all 9 entries (script not wired up yet).</p>
-        </fieldset>
-      </form>
 
       <section class="span-all" aria-labelledby="log-h">
         <h2 id="log-h">the log</h2>

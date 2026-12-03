@@ -35,65 +35,6 @@
         <p>meals from my log, oldest first, each with a photo, a star rating, a name, and a short description. anything marked [PLACEHOLDER] is waiting for me to fill in.</p>
       </section>
 
-      <form id="filter-form" class="box box--cream span-all" aria-labelledby="filter-h">
-        <fieldset>
-          <legend id="filter-h">filter + sort</legend>
-        <!-- TODO (script.js): these controls are labelled and ready; wiring them up comes later. -->
-        <div class="controls">
-          <div class="field">
-            <label for="filter-day">day</label>
-            <select id="filter-day" name="day">
-            <option value="all">all days</option>
-            <option value="mon">monday</option>
-            <option value="tue">tuesday</option>
-            <option value="wed">wednesday</option>
-            <option value="thu">thursday</option>
-            <option value="fri">friday</option>
-            <option value="sat">saturday</option>
-            <option value="sun">sunday</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="filter-meal">meal</label>
-            <select id="filter-meal" name="meal">
-            <option value="all">all meals</option>
-            <option value="breakfast">breakfast</option>
-            <option value="lunch">lunch</option>
-            <option value="dinner">dinner</option>
-            <option value="snack">snack</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="filter-cuisine">cuisine</label>
-            <select id="filter-cuisine" name="cuisine">
-            <option value="all">all cuisines</option>
-            <option value="american">american</option>
-            <option value="japanese">japanese</option>
-            <option value="mexican">mexican</option>
-            <option value="italian">italian</option>
-            <option value="homemade">homemade</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="sort-by">sort by</label>
-            <select id="sort-by" name="sort">
-            <option value="day">day of the week</option>
-            <option value="rating-desc">rating, high to low</option>
-            <option value="name">name, a to z</option>
-          </select>
-          </div>
-          <div class="field">
-            <label for="search-notes">search my notes</label>
-            <input type="search" id="search-notes" name="q">
-          </div>
-          <div class="button-row">
-            <button type="submit">apply</button>
-            <button type="reset">reset</button>
-          </div>
-        </div>
-        <p id="results-status" class="status" role="status" aria-live="polite">showing all 20 entries (script not wired up yet).</p>
-        </fieldset>
-      </form>
 
       <section class="span-all" aria-labelledby="log-h">
         <h2 id="log-h">the log</h2>
