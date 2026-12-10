@@ -236,7 +236,19 @@ footer p {
   transition: transform 200ms ease, box-shadow 200ms ease;
 }
 
-.card:hover {
+.card:hover,
+.card:focus-visible,
+.card.kbfocus {
+  transform: rotate(-2deg);
+  box-shadow: 0 0 16px 4px #9db1e3;
+}
+
+.cardfocused .card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.cardfocused .card.kbfocus:hover {
   transform: rotate(-2deg);
   box-shadow: 0 0 16px 4px #9db1e3;
 }
@@ -441,7 +453,10 @@ button:hover {
     transition: none;
   }
 
-  .card:hover {
+  .card:hover,
+  .card:focus-visible,
+  .card.kbfocus,
+  .cardfocused .card.kbfocus:hover {
     transform: none;
   }
 
